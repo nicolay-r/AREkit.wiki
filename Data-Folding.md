@@ -22,7 +22,7 @@ According to the implementation above, declaring your own folding required `fold
 This implementation considers that for a given set of data types, such as `Train`, `Test`, `Dev`, and many others,
 we declare a set of the related documents.
 
-## Folding Types
+# Folding Types
 
 One of the common type of folidings is the predefined one, or **fixed**. 
 In this type we consider a predefined separation of the document indices between predefined data types.
@@ -87,7 +87,7 @@ cv_folding = TwoClassCVFolding(supported_data_types=[DataType.Train, DataType.Te
                                splitter=splitter_simple)
 ```
 
-## Display Data-Type Foldings
+# Display Data-Type Foldings
 
 For all the folding types mentioned above, AREkit provides `fold_to_doc_ids_set` method which returns dictionary of foldings. 
 The snippet below illustrates on how the folding could be obtained:
