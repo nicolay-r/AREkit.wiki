@@ -1,5 +1,3 @@
-# Sampling for Neural Network
-
 ![alt text](https://raw.githubusercontent.com/nicolay-r/blog/master/img/arekit-collection-sampling-nn.png)
 
 In this tutorial we provide a list of steps required to prepare samples with text opinions for 
