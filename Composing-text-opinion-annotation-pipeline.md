@@ -1,5 +1,3 @@
-# Composing text-opinion annotation pipeline
-
 ![alt text](https://raw.githubusercontent.com/nicolay-r/blog/master/img/arekit-text-opinion-annotation-pipeline.png)
 
 In this post we are focusing on the relations extraction between a couple mentioned named entities in text.
