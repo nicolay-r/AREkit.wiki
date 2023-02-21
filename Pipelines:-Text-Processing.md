@@ -1,5 +1,3 @@
-# Composing text-processing pipeline
-
 ![alt text](https://raw.githubusercontent.com/nicolay-r/blog/master/img/arekit-text-parsing.png)
 
 In [AREkit-0.22.1](https://github.com/nicolay-r/AREkit), 
