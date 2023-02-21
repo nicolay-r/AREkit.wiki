@@ -184,11 +184,4 @@ in which distance in terms between participats is not exceeds amount of `50`:
 distance_filter = DistanceLimitedTextOpinionFilter(terms_per_context=50)
 ```
 
-# Conclusion
-
 > [Example code for the tutorial](https://github.com/nicolay-r/AREkit/blob/af7c951d871a693a25a0a7c72e8a0ff5ba559c4a/tests/tutorials/test_tutorial_pipeline_text_opinion_annotation.py#L43)
-
-Thank you for reading this post! 
-Now you're in details on how text opinion annotators and filters might be implemented in order to craft your own
-text opinion annotator. 
-Annotator then is requred for data sampling, which will be covered in next posts in greater details. 
