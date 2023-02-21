@@ -1,7 +1,5 @@
 ![alt text](https://raw.githubusercontent.com/nicolay-r/blog/master/img/arekit-frames.png)
 
-<!--more-->
-
 Core component of the AREkit-0.22.1 framework is a `FrameVariant`.
 The **Variant** suffix here denotes a one potential form of entry which stands behind the particular 
 frame identifier.
@@ -33,7 +31,7 @@ class FrameVariantsCollection(object):
         pass
 ```
 
-## RuSentiFrames -- Frame Variants Provider
+# RuSentiFrames -- Frame Variants Provider
 
 [RuSentiFrames](https://github.com/nicolay-r/RuSentiFrames) Represents a lexicon which describes sentiments and connotations conveyed with a predicate in a verbal or nominal form. 
 Checkout the related [paper](https://aclanthology.org/R19-1118/) for greater details.
@@ -74,7 +72,7 @@ frame_variant_collection.fill_from_iterable(
 Frame variant collection might be adopted in text parsing.
 Checkout [AREkit Tutorial: Compose your text-processing pipeline!](https://nicolay-r.github.io/blog/articles/2022-08/arekit-text-parsing-pipeline) for a greater details.
 
-## Connotation Provider
+# Connotation Provider
 
 In such cases when the only information required from frames is their connections between 
 roles (Agent, Theme), the related **connotation provider** finds its application.
