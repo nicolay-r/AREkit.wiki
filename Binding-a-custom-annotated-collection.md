@@ -1,4 +1,4 @@
-# Binding a custom annotated collection for Relation Extraction
+# Binding a custom annotated collection
 
 ![alt text](https://raw.githubusercontent.com/nicolay-r/blog/master/img/custom-collection-binding.png)
 
