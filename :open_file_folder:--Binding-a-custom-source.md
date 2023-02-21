@@ -4,7 +4,6 @@ Source for annotation usually represent a raw text or provided with the bunch of
 
 > NOTE: We may adopt a raw texts, and the latter required a side application of NER. We remain this behind this post. However, for a greater details on this point you may proceed with the following project.
 
-
 Considering that we have a collection `foo.zip` 
 ([download here](https://github.com/nicolay-r/AREkit/blob/master/tests/tutorials/data/foo.zip?raw=true)) 
 with the following structure, presented in a form of the archive:
