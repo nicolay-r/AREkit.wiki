@@ -1,5 +1,3 @@
-# Sampling for ChatGPT
-
 ![](https://github.com/nicolay-r/arekit-prompt-sampler/raw/master/logo.png)
 
 Recent advances in chatbot development makes prompt-based studies even more relevant as before. Due to the simplicity of syntax constructure of English texts and leveraged amount of data, makes it the main in the sense of deepest understanding of the questions to the best of my personal knowledge at present. Due to the latter, I am becomming interested in further advances of prompting application for ChatGPT in the case of Sentiment Analysis tasks and attitude extraction in particular.
