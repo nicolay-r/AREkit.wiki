@@ -129,7 +129,7 @@ class FooDocReader(object):
 
 Every document is considered to be a list of sentences, where every sentence is an ordinary text. Lets put some details on how we perform reading ...
 
-## Testing
+# Testing
 
 Now we can adopt the collection reader in order to receive an instances with annotated named entities (`BratNews`).
 We first provide the information about every sentences, i.e. the related text and list of mentioned named entities in it.
