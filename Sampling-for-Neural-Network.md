@@ -11,7 +11,7 @@ neural networks like convolutional or recurrent one.
 >["Process Mass-Media relations for Language Models with AREkit"](https://nicolay-r.github.io/blog/articles/2022-05/process-mass-media-relations-with-arekit)
 ; in the prior one we describe sampling process from scratch and under older API version *AREkit-0.22.0*.
 
-## Sampler Initialization
+# Sampler Initialization
 
 First, it is necessary to declare labels expected to adopted in further samples preparation process. 
 In this post we focused on sentiment-related data sampling and therefore considering the following set of labels: 
@@ -126,7 +126,7 @@ pipeline_item = NetworksInputSerializerPipelineItem(
     save_embedding=True)
 ```
 
-## Running Sampler
+# Running Sampler
 
 > [Code implementation](https://github.com/nicolay-r/AREkit/blob/6b0427201e41729f342046ec2261a0a2c6eda139/tests/tutorials/test_tutorial_pipeline_sampling_network.py#L52)
 
