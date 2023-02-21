@@ -1,5 +1,3 @@
-# Data Folding
-
 ![alt text](https://raw.githubusercontent.com/nicolay-r/blog/master/img/arekit-data-folding.png)
 
 Besides the text contents processing, retrieving information and annotating inner objects in texts, 
