@@ -1,5 +1,3 @@
-# Frame Variants and Connotation Providers
-
 ![alt text](https://raw.githubusercontent.com/nicolay-r/blog/master/img/arekit-frames.png)
 
 <!--more-->
