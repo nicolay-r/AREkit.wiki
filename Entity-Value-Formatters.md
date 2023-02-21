@@ -1,5 +1,3 @@
-# Entity Value Formatters
-
 ![alt text](https://raw.githubusercontent.com/nicolay-r/blog/master/img/arekit-entities.png)
 
 This short post illustrates implementation of the base entity formatter.
