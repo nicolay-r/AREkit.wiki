@@ -1,5 +1,3 @@
-# Sample Mass-Media Text Opinions for BERT
-
 ![alt text](https://raw.githubusercontent.com/nicolay-r/blog/master/img/arekit-collection-sampling-bert.png)
 
 In this tutorial we provide a list of steps required to prepare samples with text opinions for BERT language model.
@@ -10,7 +8,7 @@ In this tutorial we provide a list of steps required to prepare samples with tex
 >["Process Mass-Media relations for Language Models with AREkit"](https://nicolay-r.github.io/blog/articles/2022-05/process-mass-media-relations-with-arekit)
 ; in the prior one we describe sampling process from scratch and under older API version *AREkit-0.22.0*.
 
-## Sampler Initialization
+# Sampler Initialization
 
 First, it is necessary to declare labels expected to adopted in further samples preparation process.
 In this post we focused on sentiment-related data sampling and therefore considering the following 
@@ -104,8 +102,7 @@ pipeline_item = BertExperimentInputSerializerPipelineItem(
     balance_func=lambda data_type: data_type == DataType.Train)
 ```
 
-
-## Running Sampler
+# Running Sampler
 
 > [Complete tutorial code implementation](https://github.com/nicolay-r/AREkit/blob/c66ea454051adfd09d37ed8a6aed143b5e2ab186/tests/tutorials/test_tutorial_pipeline_sampling_bert.py#L71)
 
