@@ -1,7 +1,9 @@
 <p align="center">
  <img src="https://user-images.githubusercontent.com/14871187/220670925-a44aeb82-8521-47e3-9fda-bf907334a89e.png">
 <p>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/AREkit-0.22.1-orange.svg">
+</p>
 Core component of the AREkit-0.22.1 framework is a `FrameVariant`.
 The **Variant** suffix here denotes a one potential form of entry which stands behind the particular 
 frame identifier.
