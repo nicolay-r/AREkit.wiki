@@ -64,7 +64,7 @@ class FooDocumentOperations(DocumentOperations):
 ```
 
 At last, as for the `text_parser` parameter, we also have a post which covers it in a greater details.
-Please refer to the [AREkit Tutorial: Compose your text-processing pipeline!](https://nicolay-r.github.io/blog/articles/2022-08/arekit-text-parsing-pipeline) for the related details.
+Please refer to the [Compose your text-processing pipeline!](https://github.com/nicolay-r/AREkit/wiki/Pipelines:-Text-Processing) for the related details.
 
 # Text Opinion Annotators
 
