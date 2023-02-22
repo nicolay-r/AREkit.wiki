@@ -7,8 +7,6 @@ Everything mentioned above makes the further advances of prompting application f
 
 In order to perform the latter, a side-project [arekit-prompt-sampler](https://github.com/nicolay-r/arekit-prompt-sampler) for sampling large documents into small piece of texts with further translation and wrapping into promptings:
 
-> TODO: Complete description with the invented class!
-
 In AREkit since 0.23.1, we provide `PromptedSampleRowProvider` for prompting:
 
 ```python
