@@ -1,1 +1,1 @@
- © Nicolay Rusnachenko 2016-Present. Released under the [MIT license](https://github.com/nicolay-r/AREkit/blob/master/LICENSE).
+ ![logo](https://user-images.githubusercontent.com/14871187/220487187-9ac8df4d-2106-4f36-ad66-27e4b1281c37.png)© Nicolay Rusnachenko 2016-Present. Released under the [MIT license](https://github.com/nicolay-r/AREkit/blob/master/LICENSE).
