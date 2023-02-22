@@ -1,4 +1,6 @@
-![alt text](https://raw.githubusercontent.com/nicolay-r/blog/master/img/arekit-text-opinion-annotation-pipeline.png)
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/14871187/220671237-4067df53-423a-4b4b-a542-e507aba46e65.png">
+</p>
 
 In this post we are focusing on the relations extraction between a couple mentioned named entities in text.
 Speaking precisely, we consider sentiment connections between mentioned named entities in text, i.e. `positive` or `negative` (and additionally `neutral`)
