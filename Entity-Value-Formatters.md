@@ -1,4 +1,7 @@
-![alt text](https://raw.githubusercontent.com/nicolay-r/blog/master/img/arekit-entities.png)
+
+<p align="center">
+ <img src="https://user-images.githubusercontent.com/14871187/220670548-9456f686-1861-48bf-8795-a3a681db6200.png">
+</p>
 
 This short post illustrates implementation of the base entity formatter.
 Entity formatter is requred for formatting values of mentioned named entities, masking them.
