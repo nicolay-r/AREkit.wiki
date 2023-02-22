@@ -111,7 +111,7 @@ pipeline_item = BertExperimentInputSerializerPipelineItem(
 Please refer to the following posts in order to initialize your text opinion annotation pipeline (`annot_pipeline`)
 and setup Data Folding (`data_folding`):
 * [Craft your text-opinion annotation pipeline!](https://github.com/nicolay-r/AREkit/wiki/Pipelines:-Text-Opinion-Annotation)
-* [Data Folding Setup](https://nicolay-r.github.io/blog/articles/2022-09/arekit-sampling)
+* [Data Folding Setup](https://github.com/nicolay-r/AREkit/wiki/Data-Folding)
 
 Or just follow the [complete tutorial implemenation](https://github.com/nicolay-r/AREkit/blob/c66ea454051adfd09d37ed8a6aed143b5e2ab186/tests/tutorials/test_tutorial_pipeline_sampling_bert.py#L71)
 
