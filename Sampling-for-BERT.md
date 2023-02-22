@@ -6,7 +6,7 @@ In this tutorial we provide a list of steps required to prepare samples with tex
 
 > [Complete tutorial code implementation](https://github.com/nicolay-r/AREkit/blob/c66ea454051adfd09d37ed8a6aed143b5e2ab186/tests/tutorials/test_tutorial_pipeline_sampling_bert.py#L71)
 
-> **NOTE:** This post represents an updated version of the prior one
+> **NOTE:** This documentation page represents an updated version of the prior one
 >["Process Mass-Media relations for Language Models with AREkit"](https://nicolay-r.github.io/blog/articles/2022-05/process-mass-media-relations-with-arekit)
 ; in the prior one we describe sampling process from scratch and under older API version *AREkit-0.22.0*.
 
