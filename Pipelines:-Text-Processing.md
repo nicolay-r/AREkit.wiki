@@ -115,13 +115,13 @@ In AREkit-0.22.1 we provide [declaration](https://github.com/nicolay-r/AREkit/bl
 This collection allows keeping frame variants (`FrameVariant`) for a given frame ID.
 For studies in Russian we provide `RuSentiFramesCollection` which provides connotation frames that conveys the presence of sentiment relations from Agent (`A0`) towards Theme (`A1`) with such sentimnets as: *positive* (`PositiveTo` in the following example) and *negative* (`NegativeTo`). 
 Frames collection initialization is not a part of the following post so we kindly refer
-you to another 
-[Frame Variants and Connotation Providers](https://nicolay-r.github.io/blog/articles/2022-09/arekit-frames)
+you to another wiki page
+[Frame Variants and Connotation Providers](https://github.com/nicolay-r/AREkit/wiki/Frames-Annotation)
 tutorial for a greater details onto frames concepts and providers initialization.
 
 Then, application of the frame variants annotation could be adopted as follows:
-> **NOTE**: for `frame_variant_collection` initialization please follow the details of the
-[AREkit Tutorial: Frame Variants and Connotation Providers](https://nicolay-r.github.io/blog/articles/2022-09/arekit-frames)
+> **NOTE**: for `frame_variant_collection` initialization please follow the details of the following wiki page
+[Frame Variants and Connotation Providers](https://github.com/nicolay-r/AREkit/wiki/Frames-Annotation)
 post.
 
 ```python
