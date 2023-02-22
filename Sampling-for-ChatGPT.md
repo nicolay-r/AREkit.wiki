@@ -1,6 +1,9 @@
 <p align="center">
     <img src="https://user-images.githubusercontent.com/14871187/220672688-2af3338b-02f0-4c44-b384-2ef17b64784f.png">
 </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/AREkit-0.23.1-green.svg">
+</p>
 
 Recent advances of chatbot development and [its application in Stance Detection](https://arxiv.org/pdf/2212.14548.pdf)
  domain makes prompt-based studies even more relevant as before. 
