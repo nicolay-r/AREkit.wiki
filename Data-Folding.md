@@ -1,6 +1,9 @@
 <p align="center">
     <img src="https://user-images.githubusercontent.com/14871187/220486326-24029ee7-abf7-499c-8f94-290b7030ab6c.png"/>
 </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/AREkit-0.22.1-orange.svg">
+</p>
 
 Besides the text contents processing, retrieving information and annotating inner objects in texts, 
 in case of Machine Learning models it is also required to manage data subsets.
