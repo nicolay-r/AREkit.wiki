@@ -1,4 +1,7 @@
-![alt text](https://raw.githubusercontent.com/nicolay-r/blog/master/img/arekit-collection-sampling-nn.png)
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/14871187/220672170-1561214b-f565-4dde-93ed-96fe21ff64e1.png">
+</p>
+
 
 In this tutorial we provide a list of steps required to prepare samples with text opinions for 
 neural networks like convolutional or recurrent one.
