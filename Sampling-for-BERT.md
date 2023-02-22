@@ -59,8 +59,8 @@ Terms mappers allows us to customize the way on how terms will be displayed in s
 AREkit provides `BertDefaultStringTextTermsMapper`, in which you may among all 
 of the different term types customize mentioned named entities. 
 
-In terms of the latter we have a separated post 
-[AREkit Tutorial: Entity Values Formatting Examples](https://nicolay-r.github.io/blog/articles/2022-09/arekit-entity-formatters-examples).
+In terms of the latter we have a separated wiki page 
+[Entity Values Formatting Examples](https://github.com/nicolay-r/AREkit/wiki/Entity-Value-Formatters).
 From that tutorial, here we adopt `CustomEntitiesFormatter` and assign `#S` and `#O` masks towards the
 text opinion participants, i.e. subject and object respectively.
 
