@@ -1,6 +1,9 @@
 <p align="center">
     <img src="https://user-images.githubusercontent.com/14871187/220671908-8a245c88-62ff-4908-bc7b-8cc411b41d06.png">
 </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/AREkit-0.22.1-orange.svg">
+</p>
 
 In this tutorial we provide a list of steps required to prepare samples with text opinions for BERT language model.
 
