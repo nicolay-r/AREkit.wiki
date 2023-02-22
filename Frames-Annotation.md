@@ -1,4 +1,6 @@
-![alt text](https://raw.githubusercontent.com/nicolay-r/blog/master/img/arekit-frames.png)
+<p align="center">
+ <img src="https://user-images.githubusercontent.com/14871187/220670925-a44aeb82-8521-47e3-9fda-bf907334a89e.png">
+<p>
 
 Core component of the AREkit-0.22.1 framework is a `FrameVariant`.
 The **Variant** suffix here denotes a one potential form of entry which stands behind the particular 
