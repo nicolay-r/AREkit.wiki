@@ -13,7 +13,10 @@ This toolkit aims to solve data preparation problems in Relation Extraction rela
 * *️⃣ entities formatting or masking, and more.
 
 Using AREkit you may focus on preparation and experiments with your ML-models by shift all the data-preparation part onto toolset of this project for:
-neural-networks, language-models, ChatGPT.
+[neural-networks](https://github.com/nicolay-r/AREkit/wiki/Sampling-for-Neural-Network), 
+[language-models](https://github.com/nicolay-r/AREkit/wiki/Sampling-for-BERT), 
+[ChatGPT](https://github.com/nicolay-r/AREkit/wiki/Sampling-for-ChatGPT).
+
 In order to do so, we provide:
 * :file_folder: API for external [collection binding](https://github.com/nicolay-r/AREkit/wiki/Binding-a-Custom-Source) (native support of [BRAT](https://brat.nlplab.org/)-based exported annotations)
 * ➿ pipelines and iterators for handling large-scale collections serialization without out-of-memory issues.
