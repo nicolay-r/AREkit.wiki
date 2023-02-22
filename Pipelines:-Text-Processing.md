@@ -1,6 +1,9 @@
 <p align="center">
     <img src="https://user-images.githubusercontent.com/14871187/220671512-9ee88a4b-d32f-447b-8505-e967131eaa16.png">
 </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/AREkit-0.22.1-orange.svg">
+</p>
 
 In [AREkit-0.22.1](https://github.com/nicolay-r/AREkit), 
 we provide `BaseTextParser` which assumes to apply a series of text processing items, organized in a form of the `PipelineItem`'s,
