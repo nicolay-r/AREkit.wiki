@@ -1,4 +1,6 @@
-![alt text](https://raw.githubusercontent.com/nicolay-r/blog/master/img/arekit-collection-sampling-bert.png)
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/14871187/220671908-8a245c88-62ff-4908-bc7b-8cc411b41d06.png">
+</p>
 
 In this tutorial we provide a list of steps required to prepare samples with text opinions for BERT language model.
 
