@@ -88,26 +88,3 @@ cv_folding = TwoClassCVFolding(supported_data_types=[DataType.Train, DataType.Te
                                cv_count=3,
                                splitter=splitter_simple)
 ```
-
-# Display Data-Type Foldings
-
-For all the folding types mentioned above, AREkit provides `fold_to_doc_ids_set` method which returns dictionary of foldings. 
-The snippet below illustrates on how the folding could be obtained:
-```python
-def show_folding(folding):
-    assert(isinstance(folding, BaseDataFolding))
-    split_dict = folding.fold_doc_ids_set()
-    for data_type, doc_ids in split_dict.items():
-        print(data_type, doc_ids)
-```
-
-In case of the *k-fold Cross Validation* there is an additional `iter_states` method which allows us
-to iterate over a different `k` states. 
-Combining this call with a fuction declared above, all the possible data type foldings might be obtained as presented below:
-```python
-for state_index, _ in enumerate(cv_folding.iter_states()):
-    print("State: ", state_index)
-    show_folding(cv_folding)         
-```
-
-> [Tutorial code](https://github.com/nicolay-r/AREkit/blob/master/tests/tutorials/test_tutorial_data_foldings.py)
