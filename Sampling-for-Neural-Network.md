@@ -10,7 +10,7 @@ neural networks like convolutional or recurrent one.
 
 > [Code implementation](https://github.com/nicolay-r/AREkit/blob/6b0427201e41729f342046ec2261a0a2c6eda139/tests/tutorials/test_tutorial_pipeline_sampling_network.py#L52)
 
-> **NOTE:** This post represents an updated version of the prior one 
+> **NOTE:** This post represents an updated version of the
 >["Process Mass-Media relations for Language Models with AREkit"](https://nicolay-r.github.io/blog/articles/2022-05/process-mass-media-relations-with-arekit)
 ; in the prior one we describe sampling process from scratch and under older API version *AREkit-0.22.0*.
 
