@@ -1,4 +1,6 @@
-![alt text](https://raw.githubusercontent.com/nicolay-r/blog/master/img/arekit-data-folding.png)
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/14871187/220486326-24029ee7-abf7-499c-8f94-290b7030ab6c.png"/>
+</p>
 
 Besides the text contents processing, retrieving information and annotating inner objects in texts, 
 in case of Machine Learning models it is also required to manage data subsets.
