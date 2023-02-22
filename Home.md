@@ -19,8 +19,7 @@ Using AREkit you may focus on preparation and experiments with your ML-models by
 
 In order to do so, we provide:
 * :file_folder: API for external [collection binding](https://github.com/nicolay-r/AREkit/wiki/Binding-a-Custom-Source) (native support of [BRAT](https://brat.nlplab.org/)-based exported annotations)
-* ➿ pipelines and iterators for handling large-scale collections serialization without out-of-memory issues.
-[[more]](https://nicolay-r.github.io/blog/articles/2022-08/arekit-text-opinion-annotation-pipeline)
+* ➿ [pipelines](https://github.com/nicolay-r/AREkit/wiki/Pipelines:-Text-Opinion-Annotation) and iterators for handling large-scale collections serialization without out-of-memory issues.
 * evaluators which allows you to assess your trained model.
 
 AREkit is a very close to opensource framework [SeqIO](https://github.com/google/seqio) proposed by [Google](https://github.com/google) 
