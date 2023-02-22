@@ -52,9 +52,9 @@ class DocumentOperations(object):
         raise NotImplementedError()
 ```
 
-Our blog already covers the question on 
-[AREkit Tutorial: Binding a custom annotated collection for Relation Extraction](https://nicolay-r.github.io/blog/articles/2022-08/arekit-collection-bind).
-You may refer to that post for a greater details on how reader might be implemented for a `foo` example collection. 
+This wiki already covers the question on 
+[Binding a custom annotated collection for Relation Extraction](https://github.com/nicolay-r/AREkit/wiki/Binding-a-Custom-Source).
+You may refer to that page for a greater details on how reader might be implemented for a `foo` example collection. 
 The snippet below illustrates on how the related reader might be wrapped into DocumentOperations
 
 ```python
