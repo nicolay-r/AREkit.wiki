@@ -115,8 +115,8 @@ The latter represents a pipeline item, -- is an object which might be embedded i
 
 > **NOTE:** In a snippet below there is a need to declare formatter for **mentioned named entities**
 (`str_entities_fmt` parameter).
-In our blog we have a separated topic and post
-[AREkit Tutorial: Entity Values Formatting Examples](https://nicolay-r.github.io/blog/articles/2022-09/arekit-sampling-networks);
+In our blog we have a separated topic and wiki
+[Entity Values Formatting Examples](https://nicolay-r.github.io/blog/articles/2022-09/arekit-sampling-networks);
 in this example we adopt `SimpleUppercasedEntityFormatter` by default.
 
 ```python
@@ -135,8 +135,8 @@ pipeline_item = NetworksInputSerializerPipelineItem(
 
 Please refer to the following posts in order to initialize your text opinion annotation pipeline (`annot_pipeline`)
 and setup Data Folding (`data_folding`):
-* [Craft your text-opinion annotation pipeline!](https://nicolay-r.github.io/blog/articles/2022-08/arekit-text-opinion-annotation-pipeline)
-* [Data Folding Setup](https://nicolay-r.github.io/blog/articles/2022-09/arekit-sampling)
+* [Craft your text-opinion annotation pipeline!](https://github.com/nicolay-r/AREkit/wiki/Pipelines:-Text-Opinion-Annotation)
+* [Data Folding Setup](https://github.com/nicolay-r/AREkit/wiki/Data-Folding)
 
 Finally, we can compose pipeline by wrapping a predefined `pipeline_item` and then run it!
 This could be accomplished as follows:
