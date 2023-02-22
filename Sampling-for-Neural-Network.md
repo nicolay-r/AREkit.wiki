@@ -115,8 +115,8 @@ The latter represents a pipeline item, -- is an object which might be embedded i
 
 > **NOTE:** In a snippet below there is a need to declare formatter for **mentioned named entities**
 (`str_entities_fmt` parameter).
-In our blog we have a separated topic and wiki
-[Entity Values Formatting Examples](https://nicolay-r.github.io/blog/articles/2022-09/arekit-sampling-networks);
+In our blog we have a separated topic and wiki page
+[Entity Values Formatting Examples](https://github.com/nicolay-r/AREkit/wiki/Entity-Value-Formatters);
 in this example we adopt `SimpleUppercasedEntityFormatter` by default.
 
 ```python
