@@ -40,3 +40,9 @@ class PromptedSampleRowProvider(CroppedSampleRowProvider):
 
         return row
 ```
+
+Using the prompting above, it is now possible to wrap text by providing a `prompt` string with parameters:
+* `text` -- original sample to wrap
+* `s_ind` -- name of the source (subject of the attitude)
+* `t_ind` -- name of the target (object of the attitude)
+* `label` -- label value (if exists), otherwise None.
