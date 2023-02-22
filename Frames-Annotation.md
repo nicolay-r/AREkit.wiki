@@ -4,9 +4,11 @@
 <p align="center">
   <img src="https://img.shields.io/badge/AREkit-0.22.1-orange.svg">
 </p>
+
 Core component of the AREkit-0.22.1 framework is a `FrameVariant`.
 The **Variant** suffix here denotes a one potential form of entry which stands behind the particular 
 frame identifier.
+
 This entry contains list of terms (`terms`) and its identifier (`frame_id`):
 
 > **NOTE** Using `lower()` method for lowercasing is the missed refactoring of the AREkit=0.22.1 which is expected to 
