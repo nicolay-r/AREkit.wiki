@@ -1,3 +1,4 @@
+![](https://img.shields.io/badge/AREkit-0.22.1-orange.svg)
 
 <p align="center">
     <img src="https://user-images.githubusercontent.com/14871187/220485806-6299c20d-e5e6-44a4-94e2-072349a37f7b.png"/>
