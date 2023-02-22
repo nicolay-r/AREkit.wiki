@@ -111,7 +111,7 @@ text_parser = BaseTextParser([
 Frames are useful in certain Machine Learning models, designed to solve Relation Extraction problems.
 In terms of the such task as *Sentiment Analysis*, frames might be entries that convey the presence of the sentiment attutdies from one object towards the other.
 
-In AREkit-0.22.1 we provide [declaration](https://github.com/nicolay-r/AREkit/blob/629ee6d2705980b4a7ad792faa3f7baae5b57973/arekit/common/frames/variants/collection.py#L5) of the `FramesVariantsCollection`'s. 
+In [AREkit-0.22.1](https://github.com/nicolay-r/AREkit) we provide [declaration](https://github.com/nicolay-r/AREkit/blob/629ee6d2705980b4a7ad792faa3f7baae5b57973/arekit/common/frames/variants/collection.py#L5) of the `FramesVariantsCollection`'s. 
 This collection allows keeping frame variants (`FrameVariant`) for a given frame ID.
 For studies in Russian we provide `RuSentiFramesCollection` which provides connotation frames that conveys the presence of sentiment relations from Agent (`A0`) towards Theme (`A1`) with such sentimnets as: *positive* (`PositiveTo` in the following example) and *negative* (`NegativeTo`). 
 Frames collection initialization is not a part of the following post so we kindly refer
