@@ -64,8 +64,8 @@ This structure covers such further neural network features as:
 * Frames annotations 
 * Frames connotations
 
-In terms of frames connotations, we are kindly refer to our another post
-[AREkit Tutorial: Frame Variants and Connotation Providers](https://nicolay-r.github.io/blog/articles/2022-09/arekit-frames)
+In terms of frames connotations, we are kindly refer to our another wiki page
+[Frame Variants and Connotation Providers](https://github.com/nicolay-r/AREkit/wiki/Frames-Annotation)
 in which we cover frame-based providers (Russian resource based only).
  
 ```python
