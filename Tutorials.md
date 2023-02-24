@@ -23,11 +23,11 @@ This page lists all the tutorials.
     ](https://nicolay-r.github.io/blog/articles/2022-08/arekit-collection-bind)
 
 2. Pipelines of Data
-    * [Compose your text-processing pipeline!](https://nicolay-r.github.io/blog/articles/2022-08/arekit-text-parsing-pipeline)
-        * [Frame Variants and Connotation Providers](https://nicolay-r.github.io/blog/articles/2022-09/arekit-frames)
-        * [Entity Values Formatting Examples](https://nicolay-r.github.io/blog/articles/2022-09/arekit-entity-formatters-examples)
-    * [Craft your text-opinion annotation pipeline!](https://nicolay-r.github.io/blog/articles/2022-08/arekit-text-opinion-annotation-pipeline)
+    * [Compose your text-processing pipeline!](https://github.com/nicolay-r/AREkit/wiki/Pipelines:-Text-Processing)
+        * [Frame Variants and Connotation Providers](https://github.com/nicolay-r/AREkit/wiki/Frames-Annotation)
+        * [Entity Values Formatting Examples](https://github.com/nicolay-r/AREkit/wiki/Entity-Value-Formatters)
+    * [Craft your text-opinion annotation pipeline!](https://github.com/nicolay-r/AREkit/wiki/Pipelines:-Text-Opinion-Annotation)
 3. Serialization    
-    * [Data Foldings](https://nicolay-r.github.io/blog/articles/2022-08/arekit-text-parsing-pipeline)
-    * [Sample Mass-Media Text-Opinions for Neural Network](https://nicolay-r.github.io/blog/articles/2022-09/arekit-sampling-networks)
-    * [Sample Mass-Media Text-Opinions for BERT](https://nicolay-r.github.io/blog/articles/2022-09/arekit-sampling-bert)
+    * [Data Foldings](https://github.com/nicolay-r/AREkit/wiki/Data-Folding)
+    * [Sample Mass-Media Text-Opinions for Neural Network](https://github.com/nicolay-r/AREkit/wiki/Sampling-for-Neural-Network)
+    * [Sample Mass-Media Text-Opinions for BERT](https://github.com/nicolay-r/AREkit/wiki/Sampling-for-BERT)
