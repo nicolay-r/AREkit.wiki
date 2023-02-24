@@ -31,3 +31,4 @@ This page lists all the tutorials.
     * [Data Foldings](https://github.com/nicolay-r/AREkit/wiki/Data-Folding)
     * [Sample Mass-Media Text-Opinions for Neural Network](https://github.com/nicolay-r/AREkit/wiki/Sampling-for-Neural-Network)
     * [Sample Mass-Media Text-Opinions for BERT](https://github.com/nicolay-r/AREkit/wiki/Sampling-for-BERT)
+    * [Sample Mass-Media Text-Opinions for ChatGPT](https://github.com/nicolay-r/AREkit/wiki/Sampling-for-ChatGPT)
