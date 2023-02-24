@@ -1,7 +1,3 @@
-<p align="center">
-    <img src="logo.png"/>
-</p>
-
 ## Input-Sampling Tutorial Journey
 
 <p align="center">
