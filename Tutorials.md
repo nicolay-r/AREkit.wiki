@@ -10,8 +10,9 @@ This page lists all the tutorials.
 ## Input-Sampling Tutorial Journey
 
 <p align="center">
-    <img src="arekit-sources-sampling-pipeline.png"/>
+    <img src="https://user-images.githubusercontent.com/14871187/221233975-be63d0f3-241a-48ef-be4d-8436a43597d3.png"/>
 </p>
+
 
 <p align="center">
     <img src="https://img.shields.io/badge/AREkit-0.22.1-orange.svg">
