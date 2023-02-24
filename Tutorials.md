@@ -20,7 +20,7 @@ This page lists all the tutorials.
 
 1. Collection Embedding
     * [Binding a custom annotated collection for Relation Extraction
-    ](https://nicolay-r.github.io/blog/articles/2022-08/arekit-collection-bind)
+    ](https://github.com/nicolay-r/AREkit/wiki/Binding-a-Custom-Source)
 
 2. Pipelines of Data
     * [Compose your text-processing pipeline!](https://github.com/nicolay-r/AREkit/wiki/Pipelines:-Text-Processing)
