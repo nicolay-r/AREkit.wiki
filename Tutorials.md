@@ -2,9 +2,6 @@
     <img src="logo.png"/>
 </p>
 
-
-This page lists all the tutorials.
-
 ## Input-Sampling Tutorial Journey
 
 <p align="center">
