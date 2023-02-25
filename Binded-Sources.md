@@ -9,6 +9,13 @@ Includes:
 Represents a lexicon which describes sentiments and connotations conveyed with a predicate in a verbal or nominal form.
 
 ## [RuSentRel](https://github.com/nicolay-r/RuSentRel)
+RuSentRel corpus [[paper](https://arxiv.org/pdf/1808.08932.pdf)] of version 1.1 consisted of analytical articles from Internet-portal inosmi.ru. 
+These are translated into Russian texts in the domain of international politics
+obtained from foreign authoritative sources.
+The collected articles contain both the author's opinion on the subject matter of the 
+article and a large number of references mentioned between the participants of the 
+described situations. In total, 73 large analytical texts were labeled with about 2000
+relations.
 
 ## [RuAttitudes](https://github.com/nicolay-r/RuAttitudes)
 
