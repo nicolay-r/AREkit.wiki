@@ -74,8 +74,8 @@ of a given document.
 > **NOTE** in present AREkit version we consider that this statistics is provided via file (`stat.txt` according to
 the snippet below)
 
-As for `doc_ops` parameter, this parameter is related to `DocumentOperation` type, which we cover in the
-[AREkit Tutorial: Craft your text-opinion annotation pipeline!](https://github.com/nicolay-r/blog/blob/master/_posts/2022-08-31-arekit-text-opinion-annotation-pipeline.md).
+As for `doc_ops` parameter, this parameter is related to `DocumentOperation` type, which we cover in the wiki page
+[Craft your text-opinion annotation pipeline!](https://github.com/nicolay-r/AREkit/wiki/Pipelines:-Text-Opinion-Annotation).
 ```python
 doc_ops = FooDocumentOperations()
 splitter_statistical = StatBasedCrossValidationSplitter(
