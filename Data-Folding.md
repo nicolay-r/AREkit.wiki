@@ -14,6 +14,8 @@ separation might be described and passed into other pipelines required so.
 
 > [Tutorial code](https://github.com/nicolay-r/AREkit/blob/master/tests/tutorials/test_tutorial_data_foldings.py)
 
+### Fixed
+
 In order to describe document separation format, AREkit-0.22.1 provides the `BaseDataFolding` type,
 which in short could be described in the following snippet:
 ```python
