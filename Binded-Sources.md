@@ -18,5 +18,7 @@ described situations. In total, 73 large analytical texts were labeled with abou
 relations.
 
 ## [RuAttitudes](https://github.com/nicolay-r/RuAttitudes)
+Represents a collection of automatically labeled sentiment attitudes, which is developed using distant supervision (DS) approach. 
+It is considered as an application for machine learning model training.
 
 ## [RuSentNE-2023](https://github.com/dialogue-evaluation/RuSentNE-evaluation)
