@@ -11,4 +11,4 @@ Includes:
 
 ## [RuAttitudes](https://github.com/nicolay-r/RuAttitudes)
 
-## RuSentNE
+## [RuSentNE-2023](https://github.com/dialogue-evaluation/RuSentNE-evaluation)
