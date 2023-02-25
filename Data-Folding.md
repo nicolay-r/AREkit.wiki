@@ -40,11 +40,13 @@ parts = {
 fixed_folding = FixedFolding.from_parts(parts)
 ```
 
+### No Folding
 The absence of folding at all could be declared as follows:
 ```python
 no_folding = NoFolding(doc_ids=[10, 15, 20], supported_data_type=DataType.Dev)
 ```
 
+### United Folding
 We also consider a combination of the different foldings by providing a `UnitedFolding` type.
 For a particular data type, supported by at least one folding parameter, it gathers the related set of 
 documents **and unify** of all the documents behind every provided folding. 
@@ -54,7 +56,8 @@ documents **and unify** of all the documents behind every provided folding.
 united_folding = UnitedFolding([fixed_folding, no_folding])
 ```
 
-The last folding supported by AREkit is a so-called *k-fold Cross-Validational* one.
+### CV-based Folding
+Another folding supported in 0.22.1 is a so-called *k-fold Cross-Validational* one.
 This folding assumes to distribute whole set of documents among `k` parts.
 Algorithm, which describes this distribution is a part of the so called **Splitters**.
 
@@ -71,6 +74,7 @@ caclulated by a given document, in order to then consider this statistics for a 
 By default we provide a sentence-based statistics generation, which calculates an amount of sentences
 of a given document.
 
+> **UPD 25 February 2023**: The limitation based on files has been removed in later versions
 > **NOTE** in present AREkit version we consider that this statistics is provided via file (`stat.txt` according to
 the snippet below)
 
