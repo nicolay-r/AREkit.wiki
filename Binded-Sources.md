@@ -3,7 +3,8 @@
 </p>
 
 Includes:
-* [Downloader](https://github.com/nicolay-r/AREkit/blob/0.23.1-rc/arekit/contrib/source/download.py) -- script that allows to fetch all the resources with all the versions. 
+* [Downloader](https://github.com/nicolay-r/AREkit/blob/0.23.1-rc/arekit/contrib/source/download.py) script that allows to fetch all the resources with all the versions. 
+* [API over zip files](https://github.com/nicolay-r/AREkit/blob/0.23.1-rc/arekit/contrib/source/zip_utils.py) as a default mechanism which allows to perform access to the sources contents.
 
 ## [RuSentiFrames](https://github.com/nicolay-r/RuSentiFrames)
 Represents a lexicon which describes sentiments and connotations conveyed with a predicate in a verbal or nominal form.
