@@ -74,7 +74,8 @@ caclulated by a given document, in order to then consider this statistics for a 
 By default we provide a sentence-based statistics generation, which calculates an amount of sentences
 of a given document.
 
-> **UPD 25 February 2023**: The limitation based on files has been removed in later versions
+> **UPD 25 February 2023**: The limitation based on files has been removed in later versions.
+
 > **NOTE** in present AREkit version we consider that this statistics is provided via file (`stat.txt` according to
 the snippet below)
 
