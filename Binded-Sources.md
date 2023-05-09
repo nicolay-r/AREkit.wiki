@@ -6,10 +6,10 @@ Includes:
 * [Downloader](https://github.com/nicolay-r/AREkit/blob/0.23.1-rc/arekit/contrib/source/download.py) script that allows to fetch all the resources with all the versions. 
 * [API over zip files](https://github.com/nicolay-r/AREkit/blob/0.23.1-rc/arekit/contrib/source/zip_utils.py) as a default mechanism which allows to perform access to the sources contents.
 
-## [RuSentiFrames](https://github.com/nicolay-r/RuSentiFrames)
+## [RuSentiFrames-2020](https://github.com/nicolay-r/RuSentiFrames)
 Represents a lexicon which describes sentiments and connotations conveyed with a predicate in a verbal or nominal form.
 
-## [RuSentRel](https://github.com/nicolay-r/RuSentRel)
+## [RuSentRel-2018](https://github.com/nicolay-r/RuSentRel)
 RuSentRel corpus [[paper](https://arxiv.org/pdf/1808.08932.pdf)] of version 1.1 consisted of analytical articles from Internet-portal inosmi.ru. 
 These are translated into Russian texts in the domain of international politics
 obtained from foreign authoritative sources.
@@ -18,7 +18,7 @@ article and a large number of references mentioned between the participants of t
 described situations. In total, 73 large analytical texts were labeled with about 2000
 relations.
 
-## [RuAttitudes](https://github.com/nicolay-r/RuAttitudes)
+## [RuAttitudes-2019](https://github.com/nicolay-r/RuAttitudes)
 Represents a collection of automatically labeled sentiment attitudes, which is developed using distant supervision (DS) approach. 
 It is considered as an application for machine learning model training.
 
