@@ -23,3 +23,7 @@ Represents a collection of automatically labeled sentiment attitudes, which is d
 It is considered as an application for machine learning model training.
 
 ## [RuSentNE-2023](https://github.com/dialogue-evaluation/RuSentNE-evaluation)
+At present, collection is not available for public aceess. 
+Please contact [Natalia Loukachevitch](https://scholar.google.ru/citations?hl=en&user=FKkWXLkAAAAJ)
+and [Nicolay Rusnachenko](https://nicolay-r.github.io/) 
+for granting an access.
