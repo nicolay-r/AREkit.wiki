@@ -40,7 +40,7 @@ opinion_annotation = text_opinion_extraction_pipeline(
                 create_empty_collection_func=lambda: OpinionCollection(synonyms))
    ])
 ```
-Text opinion annotator declaration, which performs conversion of the document-level RuSentRel collection attitudes onto the context-level opinions
+Text opinion annotator declaration, which performs conversion of the document-level **RuSentRel** collection attitudes onto the context-level opinions
 ```python
 # Custom labels declaration.
 class PositiveLabel(Label): pass
@@ -60,4 +60,17 @@ annot = AlgorithmBasedTextOpinionAnnotator(
             synonyms=synonyms, value=value)
         create_empty_collection_func=lambda: OpinionCollection(synonyms)) 
 )
+```
+
+Application of the large (252K documents) **RuAttitudes collection** consist of annotated attitudes using distant supervision technique.
+```
+pipeline = text_opinion_extraction_pipeline(
+    annotators=[ 
+        # Index-based annotation.
+        PredefinedTextOpinionAnnotator(
+            doc_provider=doc_provider, 
+            label_formatter=RuAttitudesLabelFormatter(RuAttitudesLabelScaler()))
+    ],
+    get_doc_by_id_func=doc_parser.by_id,
+    text_parser=text_parser)
 ```
