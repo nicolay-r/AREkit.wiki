@@ -1,9 +1,16 @@
+<p align="center">
+ <img src="https://github.com/nicolay-r/AREkit/assets/14871187/d05c9de3-360d-4d70-b4a4-3e5cc12f7ab6">
+</p>
 
-Task schemata in AREkit (Python-3.6) for no-label annotated text opinion extraction from RuSentRel collection
+<p align="center">
+  <img src="https://img.shields.io/badge/AREkit-0.23.1-green.svg">
+</p>
+
+Task schemata for *no-label* annotated text opinion extraction from RuSentRel collection
 of mass-media articles written in Russian with document level sentiment attitude annotations; 
 entity annotation represent a part of BRAT, grouped in synonyms collection by their stemmed version (Yandex Mystem); 
 opinion annotation based on index-based annotation pairs and non-assigned annotation of all pairs in every sentence, 
-for which distance in words does not exceed 50 words
+for which distance in words does not exceed 50 words:
 
 ```python
 # 1. text parser pipeline.
