@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/AREkit-0.23.1-green.svg">
 </p>
 
-Task schemata for *no-label* annotated text opinion extraction from RuSentRel collection
+Task schemata for *no-label* annotated text opinion extraction from **RuSentRel collection**
 of mass-media articles written in Russian with document level sentiment attitude annotations; 
 entity annotation represent a part of BRAT, grouped in synonyms collection by their stemmed version (Yandex Mystem); 
 opinion annotation based on index-based annotation pairs and non-assigned annotation of all pairs in every sentence, 
