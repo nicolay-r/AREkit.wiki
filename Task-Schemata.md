@@ -22,9 +22,9 @@ text_parser = BaseTextParser(pipeline=[
 # Initialize empty synonyms collection.
 # Using stemming for values grouping.
 stemmer = MystemWrapper()
-synonyms = StemmerBasedSynonymCollection(
- RuSentRelSynonymsHelper.iter_groups()
- stemmer, is_read_only=False)
+synonyms = StemmerBasedSynonymCollection(RuSentRelSynonymsHelper.iter_groups(), 
+                                         stemmer, 
+                                         is_read_only=False)
 
 # Initialize provider of the documents.
 doc_provider = RuSentrelDocumentProvider()
