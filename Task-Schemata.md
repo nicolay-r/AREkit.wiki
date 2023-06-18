@@ -70,7 +70,7 @@ annot = AlgorithmBasedTextOpinionAnnotator(
 ```
 
 Application of the large (252K documents) **RuAttitudes collection** consist of annotated attitudes using distant supervision technique.
-```
+```python
 pipeline = text_opinion_extraction_pipeline(
     annotators=[ 
         # Index-based annotation.
