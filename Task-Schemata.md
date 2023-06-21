@@ -27,7 +27,7 @@ synonyms = StemmerBasedSynonymCollection(RuSentRelSynonymsHelper.iter_groups(),
                                          is_read_only=False)
 
 # Initialize provider of the documents.
-doc_provider = RuSentrelDocumentProvider()
+doc_provider = RuSentrelDocumentOperations()
 
 # 2. text opinion annotation pipeline.
 opinion_annotation = text_opinion_extraction_pipeline(
@@ -70,6 +70,8 @@ annot = AlgorithmBasedTextOpinionAnnotator(
 ```
 
 Application of the large (252K documents) **RuAttitudes collection** consist of annotated attitudes using distant supervision technique.
+
+> NOTE: Doc provider here is expected to be related to **RuAttitudes**
 ```python
 pipeline = text_opinion_extraction_pipeline(
     annotators=[ 
@@ -78,6 +80,6 @@ pipeline = text_opinion_extraction_pipeline(
             doc_provider=doc_provider, 
             label_formatter=RuAttitudesLabelFormatter(RuAttitudesLabelScaler()))
     ],
-    get_doc_by_id_func=doc_parser.by_id,
+    get_doc_by_id_func=doc_provider.by_id,
     text_parser=text_parser)
 ```
