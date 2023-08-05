@@ -10,7 +10,7 @@ Includes:
 Represents a lexicon which describes sentiments and connotations conveyed with a predicate in a verbal or nominal form.
 
 ## [RuSentRel-2018](https://github.com/nicolay-r/RuSentRel)
-RuSentRel corpus [[paper](https://arxiv.org/pdf/1808.08932.pdf)] of version 1.1 consisted of analytical articles from Internet-portal inosmi.ru. 
+RuSentRel corpus [[paper]](https://arxiv.org/pdf/1808.08932.pdf) of version 1.1 consisted of analytical articles from Internet-portal inosmi.ru. 
 These are translated into Russian texts in the domain of international politics
 obtained from foreign authoritative sources.
 The collected articles contain both the author's opinion on the subject matter of the 
@@ -29,7 +29,7 @@ and [Nicolay Rusnachenko](https://nicolay-r.github.io/)
 for granting an access.
 
 ## [NEREL](https://github.com/nerel-ds/NEREL)
-A Russian dataset with nested named entities, relations, events and linked entities.
+A Russian dataset [[paper]](https://acl-bg.org/proceedings/2021/RANLP%202021/pdf/2021.ranlp-1.100.pdf) with nested named entities, relations, events and linked entities.
 It is significantly larger than priorly existing: to date it contains 56K annotated named entities and
 39K annotated relations. Its important difference from previous datasets is annotation of nested named entities, as well as relations
 within nested entities and at the discourse level. It contains the annotation of events involving named entities and their roles in the events.
