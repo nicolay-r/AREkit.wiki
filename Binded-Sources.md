@@ -27,3 +27,9 @@ At present, collection is not available for public aceess.
 Please contact [Natalia Loukachevitch](https://scholar.google.ru/citations?hl=en&user=FKkWXLkAAAAJ)
 and [Nicolay Rusnachenko](https://nicolay-r.github.io/) 
 for granting an access.
+
+## [NEREL](https://github.com/nerel-ds/NEREL)
+A Russian dataset with nested named entities, relations, events and linked entities.
+It is significantly larger than priorly existing: to date it contains 56K annotated named entities and
+39K annotated relations. Its important difference from previous datasets is annotation of nested named entities, as well as relations
+within nested entities and at the discourse level. It contains the annotation of events involving named entities and their roles in the events.
