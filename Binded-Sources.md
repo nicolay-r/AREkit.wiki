@@ -33,3 +33,6 @@ A Russian dataset [[paper]](https://acl-bg.org/proceedings/2021/RANLP%202021/pdf
 It is significantly larger than priorly existing: to date it contains 56K annotated named entities and
 39K annotated relations. Its important difference from previous datasets is annotation of nested named entities, as well as relations
 within nested entities and at the discourse level. It contains the annotation of events involving named entities and their roles in the events.
+
+## [NEREL-BIO](https://github.com/nerel-ds/NEREL-BIO)
+NEREL-BIO -- an annotation scheme and corpus of PubMed abstracts in Russian and in English. NEREL-BIO extends the general domain dataset [NEREL](https://github.com/nerel-ds/NEREL). [NEREL-BIO annotation scheme](https://github.com/nerel-ds/NEREL-BIO/blob/master/nerel-bio-guidelines.pdf) covers both general and biomedical domains making it suitable for domain transfer experiments.
