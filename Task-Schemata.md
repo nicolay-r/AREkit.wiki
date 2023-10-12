@@ -1,5 +1,5 @@
 <p align="center">
- <img src="https://github.com/nicolay-r/AREkit/assets/14871187/d05c9de3-360d-4d70-b4a4-3e5cc12f7ab6">
+ <img src="https://github.com/nicolay-r/AREkit/assets/14871187/dfd6b469-0b35-43ee-905d-16a1cb899455">
 </p>
 
 <p align="center">
