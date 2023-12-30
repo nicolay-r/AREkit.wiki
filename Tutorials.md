@@ -9,6 +9,8 @@
     <img src="https://img.shields.io/badge/AREkit-0.22.1-orange.svg">
 </p>
 
+> **NOTE:** This journey **[has been discontinued](https://github.com/nicolay-r/AREkit/issues/537) to support since version 0.25.0**. For the related tutorials please follow the `AREkit-ss` project: https://github.com/nicolay-r/arekit-ss
+
 
 1. Collection Embedding
     * [Binding a custom annotated collection for Relation Extraction
