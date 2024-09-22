@@ -10,6 +10,6 @@ Recent advances of chatbot development and [its application in Stance Detection]
 Due to the simplicity of syntax constructure of English texts and leveraged amount of data, makes it the main in the sense of deepest understanding of the questions to the best of my personal knowledge at present. 
 Everything mentioned above makes the further advances of prompting application for ChatGPT in this field become very important.
 
-In order to perform the latter, a side-project [arekit-prompt-sampler](https://github.com/nicolay-r/arekit-prompt-sampler) for sampling large documents into small piece of texts with further translation and wrapping into promptings:
+In order to perform the latter, a side-project [arekit-ss](https://github.com/nicolay-r/arekit-prompt-sampler) for sampling large documents into small piece of texts with further translation and wrapping into promptings:
 
 In AREkit since `0.23.1`, [we provide](https://github.com/nicolay-r/AREkit/blob/0.23.1-rc/arekit/contrib/prompt/sample.py) `PromptedSampleRowProvider` for prompting.
