@@ -5,6 +5,8 @@
   <img src="https://img.shields.io/badge/AREkit-0.22.1-orange.svg">
 </p>
 
+> Update 11/11/2024: The code for this tutorial since AREkit-0.25.1 at :package: [`arekit-contrib-networks`](https://github.com/nicolay-r/arekit-contrib-networks)
+
 In this tutorial we provide a list of steps required to prepare samples with text opinions for 
 neural networks like convolutional or recurrent one.
 
